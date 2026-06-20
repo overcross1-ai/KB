@@ -1,5 +1,5 @@
 /* Service worker: офлайн-кэш базы знаний. При обновлении контента поднимите версию CACHE. */
-const CACHE = 'kb-v2-1';
+const CACHE = 'kb-v3-1';
 const FILES = [
   './',
   './index.html',
